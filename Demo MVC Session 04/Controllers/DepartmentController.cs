@@ -4,7 +4,7 @@ using Company.Pro.DAL.Models;
 using Company.Pro.PL.Dtos;
 using Microsoft.AspNetCore.Mvc;
 
-namespace Demo_MVC_Session_04
+namespace 
 {
     public class DepartmentController : Controller
     {

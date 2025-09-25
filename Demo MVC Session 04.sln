@@ -5,6 +5,10 @@ VisualStudioVersion = 17.14.36414.22 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo MVC Session 04", "Demo MVC Session 04\Demo MVC Session 04.csproj", "{989FF2C3-75B6-4850-B2CC-A70D0EECDF25}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Company.Pro.DAL", "Company.Pro.DAL\Company.Pro.DAL.csproj", "{D80BDCEF-3392-451C-ABF0-535406D7C3A1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Company.Pro.BLL", "Company.Pro.BLL\Company.Pro.BLL.csproj", "{5A98931C-0566-4D0B-B137-4B807D79F732}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +19,14 @@ Global
 		{989FF2C3-75B6-4850-B2CC-A70D0EECDF25}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{989FF2C3-75B6-4850-B2CC-A70D0EECDF25}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{989FF2C3-75B6-4850-B2CC-A70D0EECDF25}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D80BDCEF-3392-451C-ABF0-535406D7C3A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D80BDCEF-3392-451C-ABF0-535406D7C3A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D80BDCEF-3392-451C-ABF0-535406D7C3A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D80BDCEF-3392-451C-ABF0-535406D7C3A1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A98931C-0566-4D0B-B137-4B807D79F732}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A98931C-0566-4D0B-B137-4B807D79F732}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A98931C-0566-4D0B-B137-4B807D79F732}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A98931C-0566-4D0B-B137-4B807D79F732}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
