@@ -1,8 +1,8 @@
 using System.Diagnostics;
-using Demo_MVC_Session_04.Models;
+using Company.Pro.PL.Models;
 using Microsoft.AspNetCore.Mvc;
 
-namespace Demo_MVC_Session_04.Controllers
+namespace Demo_MVC_Session_04
 {
     public class HomeController : Controller
     {
